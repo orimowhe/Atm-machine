@@ -1,0 +1,18 @@
+{
+    "emman": {
+        "pin": "1234",
+        "balance": 12000.0
+    },
+    "emma": {
+        "pin": "1234",
+        "balance": 1230000.0,
+        "history": [
+            {
+                "time": "2025-10-30 03:49:28",
+                "type": "init",
+                "amount": 1230000.0,
+                "note": "Initial deposit"
+            }
+        ]
+    }
+}
